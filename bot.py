@@ -14,7 +14,7 @@ from telegram.request import HTTPXRequest
 
 TOKEN = "8635335052:AAFBTPfuWZI1tcUFxUyTyCbsQVW376EY7ko"
 ADMIN_CHAT_ID = 6632236983
-OWNER_USERNAME = "@RAHU_LKING89"
+OWNER_USERNAME = "RAHU_LKING89"
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
