@@ -34,9 +34,9 @@ logger = logging.getLogger(__name__)
 
 BOT_TOKEN = (
     os.getenv("BOT_TOKEN")
-    or "8897682640:AAGJrsMq_IWGe5w6aHZs1yVB71_mdwu2Fbg"
+    or "9092954772:AAFpq9_MDc5hDzcNCQOXkg12e7vPEJX5_dw"
 ).strip()
-ADMIN_ID = int(os.getenv("ADMIN_ID", "9154278073"))
+ADMIN_ID = int(os.getenv("ADMIN_ID", "5300458939"))
 PORT = int(os.getenv("PORT", "10000"))
 
 RENDER_EXTERNAL_URL = (os.getenv("RENDER_EXTERNAL_URL") or "").strip().rstrip("/")
