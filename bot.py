@@ -32,8 +32,8 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-BOT_TOKEN = (os.getenv("BOT_TOKEN") or "").strip()
-ADMIN_ID = int((os.getenv("ADMIN_ID") or "0").strip() or "0")
+BOT_TOKEN = (os.getenv("9188629288:AAEemUytSihbafBPgUQMWC8b1R4ro0vWXw4") or "").strip()
+ADMIN_ID = int((os.getenv("6632236983") or "0").strip() or "0")
 PORT = int((os.getenv("PORT") or "8080").strip() or "8080")
 
 RENDER_EXTERNAL_URL = (os.getenv("RENDER_EXTERNAL_URL") or "").strip().rstrip("/")
