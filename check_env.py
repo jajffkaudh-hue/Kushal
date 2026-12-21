@@ -1,7 +1,7 @@
 import os
 import sys
 
-required = ["BOT_TOKEN"]
+required = ["9004896138:AAHyymJrQa43CisWOP2PKDbpPz7ClT5cNtg"]
 missing = [k for k in required if not os.environ.get(k, "").strip()]
 
 if missing:
